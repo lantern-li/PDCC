@@ -38,7 +38,7 @@ vim build/release/chainmaker-v2.3.8-wx-org.chainmaker.org/config/wx-org.chainmak
 ```
 When modifying the execution mechanism of ChainMaker, please locate the `scheduler` field in the `bc1.yml` configuration file.
 
-Choose any of the following protocols based on your requirements. When modifying, ensure that you only change the `process_type` and `algorithm_type` parameters. Keep all other settings unchanged.
+Choose any of the following protocols based on your requirements.
 #### 2.1 PDCC Protocol
 To run ChainMaker with the PDCC Protocol, use the following configuration:
 ```yaml
